@@ -1,0 +1,32 @@
+server :
+  port : 9191
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - "*"
+info:
+  application:
+    name : springboot-actuator
+    Description : Spring Boot Actuator 2.x Enhancement
+    artifact : springboot-actuator
+    version : 0.0.1-SNAPSHOT
+  techstack:
+    java : open jdk 8
+    spring boot : 2.4.2
+    angular : 8
+    database : MySQL
